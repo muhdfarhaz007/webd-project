@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Website</title>
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        /* Navigation Bar */
+        header {
+            background-color: #243b55;
+            padding: 18px;
+            display: block;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav h2 {
+            color: white;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+        /* Welcome Section */
+        .welcome {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #dce8f5;
+        }
+        .welcome h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #243b55;
+        }
+        .welcome p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        /* Student Section */
+        .students {
+            padding: 35px 20px;
+            text-align: center;
+        }
+        .students h2,
+        .courses h2,
+        .contact h2 {
+            margin-bottom: 25px;
+            color: #243b55;
+        }
+        .student-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .card img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            margin-bottom: 12px;
+        }
+        .card h3 {
+            margin-bottom: 8px;
+            color: #243b55;
+        }
+        .card p {
+            margin: 6px;
+        }
+        /* Courses Section */
+        .courses {
+            padding: 35px 20px;
+            text-align: center;
+            background-color: #e8eef5;
+        }
+        .course-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+        .course {
+            background-color: white;
+            padding: 25px 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .course h3 {
+            color: #243b55;
+            margin-bottom: 10px;
+        }
+        /* Contact Section */
+        .contact {
+            padding: 35px 20px;
+            text-align: center;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #243b55;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #41658a;
+        }
+        /* Footer */
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            clear: both;
+        }
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .course-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .welcome h1 {
+                font-size: 25px;
+            }
+            .course-container {
+                grid-template-columns: 1fr;
+            }
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>Student Portal</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Welcome Section -->
+    <section class="welcome" id="home">
+        <h1>Welcome to Student Portal</h1>
+        <p>
+            Welcome to our student information website.
+            Here you can find student details, courses
+            and other important information.
+        </p>
+    </section>
+    <!-- Student Profiles -->
+    <section class="students" id="students">
+        <h2>Our Students</h2>
+        <div class="student-container">
+            <div class="card">
+                <img src="https://placehold.co/100"
+                     alt="Student">
+                <h3>Rahul Sharma</h3>
+                <p>Course: B.Tech CSE</p>
+                <p>Roll No: 101</p>
+            </div>
+            <div class="card">
+                <img src="https://placehold.co/100"
+                     alt="Student">
+                <h3>Aman Verma</h3>
+                <p>Course: B.Tech IT</p>
+                <p>Roll No: 102</p>
+            </div>
+            <div class="card">
+                <img src="https://placehold.co/100"
+                     alt="Student">
+                <h3>Priya Singh</h3>
+                <p>Course: B.Tech CSE</p>
+                <p>Roll No: 103</p>
+            </div>
+        </div>
+    </section>
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <h2>Available Courses</h2>
+        <div class="course-container">
+            <div class="course">
+                <h3>B.Tech CSE</h3>
+                <p>Computer Science</p>
+            </div>
+            <div class="course">
+                <h3>B.Tech IT</h3>
+                <p>Information Technology</p>
+            </div>
+            <div class="course">
+                <h3>B.Tech ECE</h3>
+                <p>Electronics</p>
+            </div>
+            <div class="course">
+                <h3>B.Tech ME</h3>
+                <p>Mechanical Engineering</p>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Form -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text"
+                   placeholder="Enter Your Name"
+                   required>
+            <input type="email"
+                   placeholder="Enter Your Email"
+                   required>
+            <textarea rows="4"
+                      placeholder="Enter Your Message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+    <!-- Footer -->s
+    <footer>
+        <p>© 2026 Student Portal. All Rights Reserved.
+            Made by Mohammad Farhaz.
+        </p>
+    </footer>
+</body>
+</html>
